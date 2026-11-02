@@ -42,6 +42,45 @@
       }
     }
   },
-  "screenshots": [],
+  "screenshots": [
+    {
+      "path": "assets/screenshots/2026-11-02-board.png",
+      "alt": "Fold fresh board at 2026-11-02",
+      "caption": "Fresh grid from python run.py (http://127.0.0.1:8766): two 2 tiles, score 0, moves 0. Best 12 carries over from this browser's prior run.",
+      "commit": "c3e67feca38e7ef82ecba7b2c7550c417f7b2f2c",
+      "taken_at": "2026-11-02",
+      "viewport": "1280x1100",
+      "width": 1280,
+      "height": 1419,
+      "status": "approved",
+      "review": {
+        "status": "approved",
+        "reviewer": "agent:kilo",
+        "method": "vision",
+        "notes": "Real full-page capture of the served game: masthead, score/best/moves, complete 4x4 grid, New game/Undo, controls hint. Coverage fresh-board view, currency commit+date+viewport recorded, honesty default grid, best carryover disclosed.",
+        "score": 92,
+        "reviewed_at": "2026-11-03"
+      }
+    },
+    {
+      "path": "assets/screenshots/2026-11-02-midgame.png",
+      "alt": "Fold after three moves at 2026-11-02",
+      "caption": "Same build after ArrowLeft/ArrowUp/ArrowRight: 8, 2 and 4 tiles, score 12, moves 3, +8 points toast.",
+      "commit": "c3e67feca38e7ef82ecba7b2c7550c417f7b2f2c",
+      "taken_at": "2026-11-02",
+      "viewport": "1280x1100",
+      "width": 1280,
+      "height": 1419,
+      "status": "approved",
+      "review": {
+        "status": "approved",
+        "reviewer": "agent:kilo",
+        "method": "vision",
+        "notes": "Real gameplay capture: merged 8 tile, score/moves increment, toast visible. Honest post-move state a fresh user reaches in three keys.",
+        "score": 91,
+        "reviewed_at": "2026-11-03"
+      }
+    }
+  ],
   "model": "community/scriptsnsenses-sys/flux-2-dev-free"
 }

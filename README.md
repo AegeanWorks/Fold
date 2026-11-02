@@ -176,3 +176,13 @@ Brand imagery is all rights reserved and is not covered by AGL-1.1; see [ASSETS.
 ## 📜 License
 
 Free for personal play under the Aegean Game License 1.1 (AGL-1.1); see [LICENSE](LICENSE). It is DRM-free: Licensor ships no DRM and a distributor may not add it. Streaming, modding and free mods are allowed. Commercial use, paid mods and AI training need the Aegean Commercial License 1.0 (ACL-1.0); see [COMMERCIAL.md](COMMERCIAL.md).
+
+<!-- aegean:screenshots:start -->
+## Screenshots
+
+<a href="https://github.com/AegeanWorks/Fold/commit/c3e67fe"><img src="assets/screenshots/2026-11-02-board.png" alt="Fold fresh board at 2026-11-02"></a>
+
+<a href="https://github.com/AegeanWorks/Fold/commit/c3e67fe"><img src="assets/screenshots/2026-11-02-midgame.png" alt="Fold after three moves at 2026-11-02"></a>
+
+*commit `c3e67fe` · 2026-11-02 · viewport 1280x1100*
+<!-- aegean:screenshots:end -->

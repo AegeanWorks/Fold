@@ -10,3 +10,4 @@ and is not covered by AGL-1.1. No third-party asset is extracted or redistribute
 | `web/`, `fold/` | code | AegeanWorks | AGL-1.1 | no separate assets |
 | `web/favicon.svg` | icon | AegeanWorks | AGL-1.1 | original artwork |
 | `assets/logo.jpg`, `assets/social-preview.png` | brand imagery | AegeanWorks | All rights reserved | no reuse without written consent |
+| `assets/screenshots/**` | captured UI screenshots | AegeanWorks | AGL-1.1 | full-page captures of the real served build, commit-stamped in `.aikit/media.json` |

@@ -40,6 +40,13 @@ contract, a dependency, a data format or the architecture; IDs are consecutive a
 - **Decision**: `DEFAULT_PORT` is `8766`. The port stays fixed, so the browser's local-storage best score remains on one origin, and `--port` still accepts any free port from 1 to 65535.
 - **Consequences**: One-click launchers open Fold without a collision when the other local tool owns 8765. A second Fold instance on 8766 exits with a Why/Fix message instead of opening a different page; the same message appears for any other occupied port.
 
+### ADR-005: First screenshot keepers are full-page captures of the real served build
+- **Date**: 2026-11-02
+- **Status**: Accepted
+- **Context**: Fold had approved brand (origami paper-plane, 6/6) but `assets/screenshots/` was empty and `media.json screenshots: []`; the UI guard is a parsed inventory, so no pixel proof existed.
+- **Decision**: Capture `python run.py` on `http://127.0.0.1:8766` with Playwright full-page 1280x1100: `2026-11-02-board.png` (fresh grid after New game: two 2 tiles, score 0, moves 0) and `2026-11-02-midgame.png` (same build after ArrowLeft/ArrowUp/ArrowRight: 8/2/4, score 12, moves 3). Record commit `c3e67fe`, date and viewport in `.aikit/media.json` and README `aegean:screenshots` block.
+- **Consequences**: Best-score carryover (12) is disclosed in the board caption because game best persists per origin; a fresh browser would show best 0. Reproduce with: `python run.py`, open the URL, New game, screenshot, three arrow keys, screenshot.
+
 ## Licensing migration (v1.0.0-agpl)
 
 - New versions use the Aegean Game License 1.1 (AGL-1.1); versions up to and including `v1.0.0-agpl` remain under GNU AGPL-3.0.
