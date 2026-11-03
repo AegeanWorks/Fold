@@ -1,53 +1,16 @@
 {
   "version": 1,
   "active_task": {
-    "task_id": "reforge:run-1",
+    "task_id": "fold-audit-waves-0-10-20",
     "last_phase": "phase 4",
-    "active_phase": 5,
-    "status": "completed",
-    "updated_at": 1793295460.6525304,
-    "owner": "opencode",
-    "started_by": "opencode",
-    "continuations": [
-      {
-        "agent": "github:fold",
-        "from": "opencode",
-        "at": 1793452618.6775758
-      }
-    ],
-    "completed_at": 1793452618.6775773
+    "active_phase": 4,
+    "status": "in_progress",
+    "updated_at": 1793722387.6201565,
+    "owner": "kilo:fold-audit",
+    "started_by": "kilo:fold-audit",
+    "continuations": []
   },
   "checkpoints": [
-    {
-      "task_id": "fold-tile-merge-v1",
-      "phase": "phase 4",
-      "phase_num": 4,
-      "description": "[5/5] Added one-click launchers play.bat, play.command and play.sh with .gitattributes and launcher tests; 45 tests, 5/5 gates, 18/18 dogfood, 81 inventory entries; checklists: passed; commit and UI evidence remain blocked because the user withheld commit authorization",
-      "files_affected": [],
-      "status": "in_progress",
-      "timestamp": 1792704869.7237911,
-      "timestamp_str": "2026-10-23 00:34:29",
-      "handoff": {
-        "state": "all source is uncommitted",
-        "next": "commit the project, then run ui begin fold --surface web, ui verify fold, and ui finish fold --reviewed",
-        "evidence": "45 tests, 5/5 gates, 18/18 dogfood, 81 inventory entries"
-      }
-    },
-    {
-      "task_id": "fold-tile-merge-v1",
-      "phase": "phase 4",
-      "phase_num": 4,
-      "description": "[5/5] Fixed the Tempo UI collision: Fold now defaults to 8766 (ADR-004), launchers open Fold's port, and the stale Tempo test server on 8765 was stopped; 45 tests and 5/5 gates pass; checklists: passed; commit and UI evidence remain blocked because the user withheld commit authorization",
-      "files_affected": [],
-      "status": "in_progress",
-      "timestamp": 1792756817.9630387,
-      "timestamp_str": "2026-10-23 15:00:17",
-      "handoff": {
-        "state": "all source is uncommitted",
-        "next": "commit the project, then run ui begin fold --surface web, ui verify fold, and ui finish fold --reviewed",
-        "evidence": "45 tests, 5/5 gates, 18/18 dogfood"
-      }
-    },
     {
       "task_id": "fold-tile-merge-v1",
       "phase": "phase 4",
@@ -267,6 +230,35 @@
       "timestamp_str": "2026-10-31 16:16:58",
       "agent": "github:fold",
       "continued_from": "opencode"
+    },
+    {
+      "task_id": "fold-audit-waves-0-10-20",
+      "phase": "phase 2",
+      "phase_num": 2,
+      "description": "[1/1] Audit waves 0,10,20 across 25 commits and declare headless mechanics core",
+      "files_affected": [],
+      "status": "in_progress",
+      "timestamp": 1793722347.6263645,
+      "timestamp_str": "2026-11-03 19:12:27",
+      "agent": "kilo:fold-audit",
+      "impact_assessment": {
+        "why": "check warns game has no mechanics contract; headless core exists but is not declared so agents and UI cannot share one proven gate",
+        "benefits": "removes WARN, adds mechanics gate exercising board+game headlessly",
+        "risks": "contract: new mechanics gate must pass; dependency: none; concurrency: none; state: project.json only",
+        "mitigation": "core paths verified to exist, test command measured 22 tests OK, full check rerun before commit"
+      },
+      "plan_digest": "b2f43e4efde0116781b25b7d4f91de38220b9834aecf9bb43bddda398020ae36"
+    },
+    {
+      "task_id": "fold-audit-waves-0-10-20",
+      "phase": "phase 4",
+      "phase_num": 4,
+      "description": "[1/1] Declared mechanics core fold/board.py+fold/game.py with 22-test headless gate; 6/6 gates, 46 tests, 18/18 dogfood, 82 inventory; checklists: passed",
+      "files_affected": [],
+      "status": "in_progress",
+      "timestamp": 1793722387.6201565,
+      "timestamp_str": "2026-11-03 19:13:07",
+      "agent": "kilo:fold-audit"
     }
   ]
 }

@@ -47,6 +47,13 @@ contract, a dependency, a data format or the architecture; IDs are consecutive a
 - **Decision**: Capture `python run.py` on `http://127.0.0.1:8766` with Playwright full-page 1280x1100: `2026-11-02-board.png` (fresh grid after New game: two 2 tiles, score 0, moves 0) and `2026-11-02-midgame.png` (same build after ArrowLeft/ArrowUp/ArrowRight: 8/2/4, score 12, moves 3). Record commit `c3e67fe`, date and viewport in `.aikit/media.json` and README `aegean:screenshots` block.
 - **Consequences**: Best-score carryover (12) is disclosed in the board caption because game best persists per origin; a fresh browser would show best 0. Reproduce with: `python run.py`, open the URL, New game, screenshot, three arrow keys, screenshot.
 
+### ADR-006: Declare the headless mechanics core for the shared game gate
+- **Date**: 2026-11-03
+- **Status**: Accepted
+- **Context**: `python aikit.py check fold` warned the game had no mechanics contract, so no gate proved the headless core the browser and an agent both rely on.
+- **Decision**: `.aikit/project.json` declares `mechanics.core` as `fold/board.py` and `fold/game.py` with `mechanics.test` as `python -m unittest tests.test_board tests.test_game` (22 tests, no socket).
+- **Consequences**: `check` adds a mechanics gate alongside test and dogfood; the UI and agents exercise the same pure rules. The cost is one extra fast gate on every check.
+
 ## Licensing migration (v1.0.0-agpl)
 
 - New versions use the Aegean Game License 1.1 (AGL-1.1); versions up to and including `v1.0.0-agpl` remain under GNU AGPL-3.0.

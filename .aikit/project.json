@@ -5,6 +5,13 @@
   "gates": {
     "dogfood": "python tools/dogfood.py"
   },
+  "mechanics": {
+    "core": [
+      "fold/board.py",
+      "fold/game.py"
+    ],
+    "test": "python -m unittest tests.test_board tests.test_game"
+  },
   "ui_required": false,
   "created": "2026-10-22",
   "has_ui": true,
