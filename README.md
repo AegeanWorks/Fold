@@ -5,6 +5,8 @@
 <p align="center"><a href="LICENSE"><img src="https://img.shields.io/badge/license-AGL--1.1-7048e8" alt="License"></a> <a href="https://github.com/AegeanWorks/AIKit"><img src="https://img.shields.io/badge/AIKit-integrated-6f42c1" alt="AIKit Integrated"></a></p>
 <!-- aegean:media:end -->
 
+> **Archived**: Completed (archived 2026-11-05). This project is read-only; its GitHub repository is archived.
+
 
 A small 4x4 tile-merge game you run on your own machine: one Python process, a browser
 page, no third-party dependencies, no account and no network calls. Slide the grid, join
