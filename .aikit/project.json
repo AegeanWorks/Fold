@@ -65,5 +65,11 @@
     "aegean-game-license",
     "drm-free",
     "commercial-license"
-  ]
+  ],
+  "archived": true,
+  "archived_at": "2026-11-05",
+  "archive_reason": "Completed",
+  "archive_repo": "AegeanWorks/Fold",
+  "archive_description": "[ARCHIVED] A small 4x4 tile-merge game you run on your own machine: one Python process, a browser page, no third-party dependencies, no account and no network calls. Slide the grid, join matching tiles, and chase 2048. The server owns the rules; the browser only renders the snapshot it returns.",
+  "archive_origin": "projects/Fold"
 }
